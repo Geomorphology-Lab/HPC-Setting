@@ -76,3 +76,8 @@ const watcher = new IntersectionObserver((entries) => {
   }
 }, { rootMargin: '-20% 0px -80% 0px' });
 for (const section of document.querySelectorAll('main section')) watcher.observe(section);
+
+// 사진을 지나 스크롤하면 상단 메뉴 배경을 검게 채웁니다.
+const topBar = document.querySelector('.top');
+new IntersectionObserver(([entry]) => topBar.classList.toggle('solid', !entry.isIntersecting),
+  { rootMargin: '-72px 0px 0px 0px' }).observe(document.querySelector('.hero h1'));
