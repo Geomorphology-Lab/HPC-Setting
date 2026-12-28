@@ -1,0 +1,2 @@
+# 배포 파일은 줄바꿈까지 원본 그대로 유지합니다 (.cmd는 CRLF, .sh는 LF).
+docs/downloads/** -text
