@@ -1,7 +1,7 @@
-:root{color-scheme:light dark;
-  --bg:light-dark(#fff,#0c0c0c);--ink:light-dark(#111,#ededed);--soft:light-dark(#555,#b0b0b0);
-  --line:light-dark(#dcdcdc,#333);--link:light-dark(#00607a,#6fcbe0);
-  --sand:light-dark(#d9f0ee,#0f3b3c);--tint:light-dark(#f2f2f2,#1f1f1f);
+:root{color-scheme:only light;
+  --bg:#fff;--ink:#111;--soft:#555;
+  --line:#dcdcdc;--link:#00607a;
+  --sand:#d9f0ee;--tint:#f2f2f2;
   --pc:#0b4f63;--server:#161616;--claude:#4a4a4a;--gutter:max(20px,calc(50vw - 592px))}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:88px;scroll-behavior:smooth;-webkit-text-size-adjust:100%}
@@ -40,7 +40,7 @@ code{font:.9em/1.6 "IBM Plex Mono",Consolas,"Pretendard Variable","Malgun Gothic
 :not(pre)>code{background:var(--tint);padding:.1em .35em;}
 .steps{list-style:none;counter-reset:s;padding:0;margin:12px 0}
 .steps>li{counter-increment:s;position:relative;padding:0 0 22px 56px;margin:0}
-.steps>li::before{content:counter(s);position:absolute;left:0;top:0;width:36px;height:36px;border-radius:50%;background:light-dark(#000,#fff);color:light-dark(#fff,#000);font-weight:700;display:grid;place-items:center}
+.steps>li::before{content:counter(s);position:absolute;left:0;top:0;width:36px;height:36px;border-radius:50%;background:#000;color:#fff;font-weight:700;display:grid;place-items:center}
 .steps>li:not(:last-child)::after{content:"";position:absolute;left:17px;top:40px;bottom:4px;width:2px;background:var(--line)}
 .steps strong{display:block;font-size:18px}
 .note{background:var(--sand);padding:18px 22px;margin:16px 0}
@@ -60,8 +60,8 @@ pre{margin:12px 0 20px;padding:16px 18px;overflow-x:auto;background:var(--server
 form{background:var(--tint);padding:18px 22px;margin:16px 0 4px}
 label{display:block;font-weight:600}
 input{font:16px "IBM Plex Mono",Consolas,monospace;width:100%;max-width:360px;height:46px;padding:0 12px;margin:6px 0;border:1px solid var(--soft);background:var(--bg);color:var(--ink)}
-input[aria-invalid=true]{border:2px solid light-dark(#b3261e,#ff9a8f)}
-form p{margin:0;font-size:15px;color:var(--soft)}input[aria-invalid=true]+p{color:light-dark(#b3261e,#ff9a8f)}
+input[aria-invalid=true]{border:2px solid #b3261e}
+form p{margin:0;font-size:15px;color:var(--soft)}input[aria-invalid=true]+p{color:#b3261e}
 
 footer{background:#000;color:#fff;padding-block:48px}footer h2{font-size:22px}
 footer ul{list-style:none;padding:0}footer a{color:#8fe0dc;display:inline-block;padding-block:6px;margin-right:8px}footer p{color:#bccbc6;font-size:15px;margin-top:24px}
